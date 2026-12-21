@@ -244,6 +244,8 @@
       boxes.forEach(function (box) {
         box.hidden = !Array.from(box.querySelectorAll(".maprow")).some(function (r) { return !r.hidden; });
       });
+      const overview = document.getElementById("overview");
+      if (overview) overview.hidden = !!(words.length || tier);
       if (status) status.textContent = "Showing " + commas(seen) + " of " + commas(total) + (total === 1 ? " topic" : " topics");
       if (none) {
         none.hidden = seen !== 0 || !typed;

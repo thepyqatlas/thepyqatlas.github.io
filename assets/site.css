@@ -142,7 +142,7 @@ a.chip,button.chip{position:relative}
 a.chip::before,button.chip::before{content:"";position:absolute;left:0;right:0;top:-5px;bottom:-5px}
 .js .themes .chip{background:var(--surface-2);color:var(--text);cursor:pointer}
 a.chip:active,.js .themes .chip[aria-pressed="false"]:active,button.chip[aria-pressed="false"]:active{background:var(--border)}
-.themes .chip[aria-pressed="true"],.js .themes:not(.is-ready) li:first-child .chip,button.chip[aria-pressed="true"]{background:var(--text);color:var(--bg)}
+.themes .chip[aria-pressed="true"],.js .themes:not(.is-ready) li:first-child .chip:not([aria-pressed]),button.chip[aria-pressed="true"]{background:var(--text);color:var(--bg)}
 .themes-status{margin:var(--s1) 0 0}
 .tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0 0 var(--s4);border:1px solid var(--border);border-radius:10px}
 .tabs-link{position:relative;display:flex;align-items:center;justify-content:center;min-height:2.75rem;padding:var(--s1) var(--s2);border-radius:0;color:var(--text);text-align:center;text-decoration:none;font-weight:600}
@@ -231,13 +231,14 @@ span.vs-side{background:none}
 @media (min-width: 900px) and (min-height: 640px){.soon{position:fixed;right:var(--s5);bottom:var(--s5);max-width:300px;margin:0}
 .is-landing .footer-in{max-width:min(var(--read),50%);margin-left:max(0px,calc(50% - 21.25rem - var(--pad)))}
 }
-.landing-ig a,.readall-open a,.readall-top a,.mapchapter-top a,.news-links a,.mapfilter-more,.bars--rank a,.page>p:not([class])>a{display:inline-block;padding:var(--s3) 0}
+.landing-ig a,.readall-open a,.readall-top a,.mapchapter-top a,.news-links a,.mapfilter-more,.bars--rank a{display:inline-block;padding:var(--s3) 0}
+.page>p:not([class])>a{padding:var(--s3) 0}
 .readall-open,.readall-top,.mapchapter-top,.news-links{margin:0}
 .news-links a{margin-right:var(--s4)}
 .hublist-related a,.readall-related a{display:inline-block;padding:var(--s3) 0;margin:var(--s1) 0 var(--s1) var(--s1)}
 .js .graph-list{display:none}
 .is-list .graph-list,.is-failed .graph-list,.js-failed .graph-list{display:block}
-.is-list .graph,.is-failed .graph,.is-failed .graph-hint,.is-failed .viewswitch,.js-failed .graph,.js-failed .graph-hint,.js-failed .viewswitch,.js-failed .finder,.js-failed .finder-start,.js-failed .finder-status{display:none}
+.is-list .graph,.is-list .graph-hint,.is-failed .graph,.is-failed .graph-hint,.is-failed .viewswitch,.js-failed .graph,.js-failed .graph-hint,.js-failed .viewswitch,.js-failed .finder,.js-failed .finder-start,.js-failed .finder-status{display:none}
 .js-failed .graph-failed,.js-failed .finder-failed{display:block !important}
 .graph-hint{margin:0 0 var(--s2)}
 .viewswitch{display:flex;margin:0 0 var(--s4)}
@@ -309,6 +310,8 @@ a:active,summary:active{background-color:var(--surface-2)}
 .btn--primary:active{background-color:var(--accent);opacity:.85}
 @media (min-width: 600px){
 :root{--pad:var(--s5);--sect:var(--s7)}
+.mapchapters{overflow:visible}
+.mapchapters .chips{flex-wrap:wrap}
 h1{font-size:2.25rem;line-height:2.625rem}
 .btn--primary{width:auto}
 .graph{margin:0 0 var(--s4);border-width:1px;border-radius:10px}

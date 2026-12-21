@@ -80,7 +80,8 @@
     data.topics.forEach(function (x) {
       var d = ds[x.d] || {};
       var e = add(1, x, d.u + String(x.i).toLowerCase() + "/",
-        [d.n, x.h].filter(Boolean).join(SEP), [x.s, x.h], x.j);
+        [d.n, x.h].filter(Boolean).join(SEP),
+        [x.s, x.h, d.n, x.i, clean(x.i).replace(/ /g, "")], x.j);
       byId[x.i] = e;
     });
     (data.maptopics || []).forEach(function (x) {

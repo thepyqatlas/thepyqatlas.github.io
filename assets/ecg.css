@@ -1,0 +1,51 @@
+/* ECG Atlas page. Made by ecg-atlas-v6/build_site.py; edit the source there. */
+:root{
+--paper:#fff8f7;--grid-small:rgba(214,70,70,.13);--grid-big:rgba(214,70,70,.34);
+--trace:#1b1b1f;--zone:rgba(232,131,58,.17);
+}
+@media (prefers-color-scheme: dark){
+:root{
+--paper:#191416;--grid-small:rgba(240,120,120,.11);--grid-big:rgba(240,120,120,.27);
+--trace:#f2f2f4;--zone:rgba(240,160,99,.18);
+}
+}
+.ecg h2,.ecg h3{margin:0}
+.ecg p{margin-bottom:12px}
+.ecg .chips li{margin:0}
+.ecg .card{padding:0;background:none}
+.ecg .dot{margin-right:6px}
+.ecg-note{margin-top:32px;color:var(--muted);font-size:.875rem;line-height:1.25rem}
+.ecg .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.ecg .chip{display:inline-flex;align-items:center;min-height:36px;padding:4px 12px;border:1px solid transparent;border-radius:999px;background:var(--surface-2);color:var(--text);font-size:.875rem;line-height:1.25rem;text-decoration:none;font-variant-numeric:tabular-nums}
+.ecg .chip--plain{background:none;border-color:var(--border);color:var(--muted)}
+.ecg a.chip{min-height:44px;min-width:44px;justify-content:center}
+.ecg a.chip:active{background:var(--border)}
+.ecg .jump-group{margin:16px 0 0}
+.ecg .jump-group h2{margin-bottom:8px;font-size:.875rem;line-height:1.25rem;color:var(--muted)}
+.ecg .card{margin:24px 0 0;border:1px solid var(--border);border-radius:12px;overflow:hidden;scroll-margin-top:8px}
+.ecg .card:focus{outline:none}
+.ecg .card>*{margin-left:12px;margin-right:12px}
+.ecg .card h2{margin-top:12px;margin-bottom:8px}
+.ecg .card>canvas{display:block;width:100%;margin:0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);background:var(--paper)}
+.ecg .controls{display:flex;gap:8px;margin-top:10px;margin-bottom:12px}
+.ecg .controls button{flex:1 1 0;min-width:0;min-height:44px;padding:4px 6px;border:1px solid var(--border);border-radius:10px;background:var(--surface);color:var(--text);font:600 .9375rem/1.2 var(--font);cursor:pointer;-webkit-appearance:none;appearance:none}
+.ecg .controls button.clue-btn{flex-grow:1.5;border-color:var(--accent)}
+.ecg .controls button[aria-pressed="true"]{background:var(--text);border-color:var(--text);color:var(--bg)}
+.ecg .facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 12px;margin-top:0;margin-bottom:12px;padding:8px 12px;border-radius:10px;background:var(--surface);font-size:.875rem;line-height:1.25rem}
+.ecg .facts dt{color:var(--muted)}
+.ecg .facts dd{margin:0;font-weight:600}
+.ecg .clue{padding:12px;border-left:4px solid var(--accent);border-radius:0 10px 10px 0;background:var(--surface);margin-bottom:12px}
+.ecg .clue p:last-child{margin-bottom:0}
+.ecg .clue .trap{color:var(--muted)}
+.ecg .clue .trap strong{color:var(--text)}
+.ecg .exam{margin-bottom:12px}
+.ecg .exam h3{margin-bottom:4px}
+.ecg .exam p{margin-bottom:8px}
+.ecg .exam .chips{gap:6px}
+.ecg .exam .chip{min-height:28px;padding:2px 10px;font-size:.8125rem}
+.ecg .caution{margin-bottom:12px;padding:8px 12px;border:1px solid var(--border);border-radius:10px;font-size:.9375rem;line-height:1.4375rem}
+.ecg .maptopic{color:var(--muted);font-size:.8125rem;line-height:1.25rem}
+@media (min-width:600px){
+.ecg .facts{grid-template-columns:repeat(4,minmax(0,1fr))}
+.ecg .controls{max-width:420px}
+}

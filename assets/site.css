@@ -66,6 +66,12 @@ span.is-soon{color:var(--muted);text-decoration:none;cursor:default}
 @media (max-width: 21.2em){.brand-mark{display:none}
 .topnav-link{padding:0 var(--s1)}
 }
+@media (max-width:26.5em){.topnav{margin-left:0}
+.topnav-link{padding:0 var(--s1);margin-left:var(--s1);font-size:.875rem}
+.topnav-icon{min-width:2.5rem;margin-left:0;padding:0}
+.brand-mark{margin-right:var(--s1)}
+}
+@media (max-width:23em){.brand-mark{display:none}}
 .crumbs ol{display:flex;margin:var(--s1) 0 0;padding:0;list-style:none;white-space:nowrap}
 .crumbs li{display:flex;align-items:center;flex:0 1 auto;min-width:3.5em}
 .crumbs li:nth-last-child(2){flex-shrink:10000}
